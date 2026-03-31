@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                ro.upt.student.sef.studentmanager/ro.upt.student.sef.studentmanager.HelloApplication
+                                ro.upt.student.sef.studentmanager/loose.oose.fis.lab.student.manager.HelloApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
